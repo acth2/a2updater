@@ -1,1 +1,0 @@
-rootProject.name = "a2util-updater"
