@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/bash
 #This script create a client so the server recognize your software.
 
 set -euo pipefail
