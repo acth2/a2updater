@@ -1,5 +1,5 @@
 package fr.acth2.updater;
-
+import javax.swing.*;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -24,5 +24,6 @@ public class Main {
         }
 
         Files.move(updatedJar, outdatedJar, StandardCopyOption.REPLACE_EXISTING);
+        new ProcessBuilder("java", "-jar", outdatedJar.toAbsolutePath().toString()).inheritIO().start();
     }
 }
